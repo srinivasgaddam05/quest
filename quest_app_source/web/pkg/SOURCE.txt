@@ -1,0 +1,5 @@
+Official Vodozemac 0.9.2 browser release.
+Source: https://github.com/famedly/dart-vodozemac/tree/v0.9.2
+Archive: https://github.com/famedly/dart-vodozemac/releases/download/v0.9.2/vodozemac-web.zip
+Archive SHA-256: f1e3294980e6f3a1744bceaaf5a1478c62bafabde637f2860ffd4632f088c59e
+The browser bindings and Dart package versions must match.

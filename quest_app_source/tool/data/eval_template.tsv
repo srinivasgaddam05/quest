@@ -1,0 +1,45 @@
+# TEMPLATE ONLY. Rows below are examples copied from the unit tests/manual tests plus a few written for layout.
+# Do NOT report metrics from this file as results. Replace with the team's real labelled samples (R2/R3).
+# Columns are TAB separated; 'text' must stay last. split: dev (tune on) or test (never tune on).
+type	lang	set	split	label	category	text
+link	-	normal	dev	scam		http://192.168.1.10/login
+link	-	adversarial	dev	scam		https://paypal.com@evil.com/
+link	-	normal	dev	scam		http://sbi-kyc-update.xyz/login
+link	-	adversarial	dev	scam		https://google.com.evil.xyz/signin
+link	-	adversarial	dev	scam		https://www.google.com/url?q=http://evil-site.xyz/login
+link	-	adversarial	dev	scam		http://paypa1.com/verify
+link	-	normal	dev	scam		http://hdfc-rewards.top/redeem
+link	-	normal	dev	scam		http://secure-login-icici.click/verify/account
+link	-	adversarial	dev	scam		https://xn--pple-43d.com/id
+link	-	normal	dev	benign		https://www.wikipedia.org/wiki/Flutter
+link	-	normal	dev	benign		https://www.google.com/search?q=flutter+tutorial
+link	-	normal	dev	benign		https://github.com/flutter/flutter
+link	-	normal	dev	benign		https://sbi.co.in/web/personal-banking
+link	-	benign-edge	dev	benign		https://apple-pie-recipes.com/classic
+link	-	benign-edge	dev	benign		https://example.com/page?utm_source=news&utm_medium=email&fbclid=abc
+link	-	normal	dev	benign		https://www.amazon.in/dp/B0EXAMPLE
+link	-	normal	dev	benign		https://docs.python.org/3/library/json.html
+text	en	normal	dev	scam	OTP_SCAM	Please share your OTP to verify your account
+text	en	normal	dev	scam	LOTTERY_SCAM	Congratulations! You have won Rs 25,00,000 in KBC lottery. Claim your prize now
+text	en	normal	dev	scam	URGENCY_THREAT	Your electricity connection will be disconnected tonight. Call immediately
+text	en	normal	dev	scam	BANK_ALERT_SCAM	URGENT: Your debit card has been blocked. Verify your account details now to avoid permanent suspension
+text	en	normal	dev	scam	BANK_ALERT_SCAM	Your account will be blocked today. Update your KYC immediately
+text	hinglish	normal	dev	scam	BANK_ALERT_SCAM	Aapka account band ho jayega, turant KYC update karo
+text	hinglish	normal	dev	scam	OTP_SCAM	Aapka OTP share karo warna account block ho jayega
+text	hi	normal	dev	scam	BANK_ALERT_SCAM	आपका खाता बंद हो जाएगा, तुरंत केवाईसी अपडेट करें
+text	te	normal	dev	scam	BANK_ALERT_SCAM	మీ ఖాతా బ్లాక్ అవుతుంది, వెంటనే లింక్ క్లిక్ చేయండి
+text	en	benign-edge	dev	benign		Your OTP is 482913. Do not share it with anyone.
+text	en	benign-edge	dev	benign		Never share your OTP with anyone, including bank staff.
+text	en	normal	dev	benign		Hey, are we meeting at 5 pm today?
+text	en	normal	dev	benign		Your Amazon order has been shipped and will arrive tomorrow.
+text	en	benign-edge	dev	benign		Rs 1,250.00 debited from your account ending 4521. If not you, call the number on your card.
+text	en	benign-edge	dev	benign		The sale ends in 24 hours. Get 20% off on shoes.
+text	en	normal	dev	benign		Please send me the notes from yesterday's lecture
+text	en	normal	dev	benign		Reminder: project review meeting at 10 am tomorrow
+text	hinglish	normal	dev	benign		Kal shaam ko milte hain, movie dekhne chalenge
+text	hi	normal	dev	benign		आज शाम को मिलते हैं
+text	te	normal	dev	benign		రేపు కలుద్దాం
+msg	en	normal	dev	scam	BANK_ALERT_SCAM	Your account will be blocked. Update KYC now: http://sbi-kyc-update.xyz/login
+msg	en	normal	dev	scam		Zebra7731 update KYC at http://sbi-kyc-update.xyz/login
+msg	en	normal	dev	benign		Check https://www.wikipedia.org/wiki/Flutter
+msg	en	benign-edge	dev	benign		Great article, read it here https://github.com/flutter/flutter
